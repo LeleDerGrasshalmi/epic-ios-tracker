@@ -54,6 +54,15 @@
          "beta": false,
          "versions": [
             {
+               "version": "44.00",
+               "date": "2026-12-05T00:00:00.0000000Z",
+               "localizedDescription": "",
+               "downloadURL": "https://content-download-egs.distro.on.epicgames.com/iOS/Org/o-aa83a0a9bc45e98c80c1b1c9d92e9e/prod-fn/Fortnite/2c0e416a-131f-427b-a1cf-ca37cf28b4f7/",
+               "size": 2119901184,
+               "minOSVersion": "17.6",
+               "buildVersion": "61147054.1.1"
+            },
+            {
                "version": "43.11",
                "date": "2026-11-24T00:00:00.0000000Z",
                "localizedDescription": "",
