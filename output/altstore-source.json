@@ -54,6 +54,15 @@
          "beta": false,
          "versions": [
             {
+               "version": "44.00.1",
+               "date": "2026-12-09T00:00:00.0000000Z",
+               "localizedDescription": "",
+               "downloadURL": "https://content-download-egs.distro.on.epicgames.com/iOS/Org/o-aa83a0a9bc45e98c80c1b1c9d92e9e/prod-fn/Fortnite/98df3dfd-ff0a-4518-bd3b-ce17f5940c54/",
+               "size": 2120851456,
+               "minOSVersion": "17.6",
+               "buildVersion": "61384392.3.4"
+            },
+            {
                "version": "44.00",
                "date": "2026-12-05T00:00:00.0000000Z",
                "localizedDescription": "",
@@ -1159,6 +1168,24 @@
          ],
          "beta": false,
          "versions": [
+            {
+               "version": "21.3.3",
+               "date": "2026-12-09T00:00:00.0000000Z",
+               "localizedDescription": "",
+               "downloadURL": "https://content-download-egs.distro.on.epicgames.com/iOS/Org/o-4m3t3rbr8yw4rpfdlb6yjppdf6ztbf/d42d7101bb7a41c09a810ee418b7d3d0/4c1e51b2a65b409198e8203171aa98fd/8de9d91b-e31b-4530-94d5-49eb6be4bd35/",
+               "size": 2496247808,
+               "minOSVersion": "17.6",
+               "buildVersion": "8354"
+            },
+            {
+               "version": "21.3.3",
+               "date": "2026-12-09T00:00:00.0000000Z",
+               "localizedDescription": "",
+               "downloadURL": "https://content-download-egs.distro.on.epicgames.com/iOS/Org/o-4m3t3rbr8yw4rpfdlb6yjppdf6ztbf/d42d7101bb7a41c09a810ee418b7d3d0/4c1e51b2a65b409198e8203171aa98fd/8de9d91b-e31b-4530-94d5-49eb6be4bd35/",
+               "size": 2496247808,
+               "minOSVersion": "17.6",
+               "buildVersion": "8354"
+            },
             {
                "version": "21.3.2",
                "date": "2026-10-15T00:00:00.0000000Z",
